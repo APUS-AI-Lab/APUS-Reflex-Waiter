@@ -1,0 +1,36 @@
+{
+  "name": "reflex-worker",
+  "version": "0.2.0",
+  "description": "600ms System-1 copilot powered by APUS_Reflex2.2: Stop verification guard, PreToolUse anti-cheat and redline guard, PostToolUse loop breaker, and permission triage.",
+  "author": {
+    "name": "APUS AI Lab",
+    "url": "https://github.com/APUS-AI-Lab"
+  },
+  "homepage": "https://github.com/APUS-AI-Lab/apus-reflex-plugin",
+  "repository": "https://github.com/APUS-AI-Lab/apus-reflex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "reflex",
+    "system-one",
+    "guardrails",
+    "hooks",
+    "mcp",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "APUS Reflex Worker",
+    "shortDescription": "600ms System-1 copilot for coding agents",
+    "longDescription": "Self-starting local reflexd daemon + APUS_Reflex2.2 Reflex Pulse guards for Claude Code and Codex CLI: prevents premature stops, blocks test-assertion cheating and redline commands, breaks debugging loops, and triages approvals with deterministic safety gates.",
+    "developerName": "APUS AI Lab",
+    "category": "Developer Tools",
+    "websiteURL": "https://github.com/APUS-AI-Lab/apus-reflex-plugin",
+    "privacyPolicyURL": "https://github.com/APUS-AI-Lab/apus-reflex-plugin/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/APUS-AI-Lab/apus-reflex-plugin/blob/main/LICENSE",
+    "brandColor": "#0EA5E9",
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "apus-reflex",
+  "interface": {
+    "displayName": "APUS Reflex"
+  },
+  "plugins": [
+    {
+      "name": "reflex-worker",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reflex-worker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*", "reflex-worker--v*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  unit-and-hygiene:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python-version: ["3.10", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Release hygiene and version parity
+        run: python3 tests/check_release_hygiene.py
+      - name: Run L0 unit, security, daemon IPC, and MCP tests
+        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
+
+  live-l1-benchmark:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/')
+    needs: unit-and-hygiene
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run live APUS_Reflex2.2 L1 benchmark (when secret configured)
+        env:
+          REFLEX22_API_KEY: ${{ secrets.REFLEX22_API_KEY }}
+        run: |
+          if [ -z "$REFLEX22_API_KEY" ]; then
+            echo "Skipping live L1 benchmark (REFLEX22_API_KEY repository secret not configured)."
+            exit 0
+          fi
+          python3 tests/bench_l1_reflex22.py

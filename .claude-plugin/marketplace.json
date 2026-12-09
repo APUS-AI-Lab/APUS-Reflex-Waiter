@@ -1,0 +1,29 @@
+{
+  "name": "apus-reflex",
+  "owner": {
+    "name": "APUS AI Lab",
+    "url": "https://github.com/APUS-AI-Lab"
+  },
+  "metadata": {
+    "description": "APUS Reflex Worker V2 dual-host System 1 attention proxy marketplace for Claude Code and Codex CLI."
+  },
+  "plugins": [
+    {
+      "name": "reflex-worker",
+      "source": "./plugins/reflex-worker",
+      "description": "600ms System-1 copilot powered by APUS_Reflex2.2: blocks premature stops, test-assertion cheating, destructive redlines, and debugging loops across Claude Code and Codex CLI.",
+      "version": "0.2.0",
+      "homepage": "https://github.com/APUS-AI-Lab/apus-reflex-plugin",
+      "repository": "https://github.com/APUS-AI-Lab/apus-reflex-plugin",
+      "license": "MIT",
+      "keywords": [
+        "reflex",
+        "system-one",
+        "guardrails",
+        "hooks",
+        "mcp",
+        "verification"
+      ]
+    }
+  ]
+}
