@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLUGIN = ROOT / "plugins" / "reflex-worker"
+PLUGIN = ROOT / "plugins" / "reflex-waiter"
 
 SECRET_PATTERNS = (
     re.compile(r"BLOskNv"),
@@ -43,11 +43,11 @@ def main() -> int:
         errors.append(f"Claude plugin.json version {claude_pl.get('version')} != runtime {runtime_ver}")
     if codex_pl.get("version") != runtime_ver:
         errors.append(f"Codex plugin.json version {codex_pl.get('version')} != runtime {runtime_ver}")
-    mp_entry = next((p for p in claude_mp.get("plugins", []) if p.get("name") == "reflex-worker"), {})
+    mp_entry = next((p for p in claude_mp.get("plugins", []) if p.get("name") == "reflex-waiter"), {})
     if mp_entry.get("version") != runtime_ver:
         errors.append(f"Claude marketplace.json version {mp_entry.get('version')} != runtime {runtime_ver}")
-    if not any(p.get("name") == "reflex-worker" for p in codex_mp.get("plugins", [])):
-        errors.append("Codex marketplace.json missing reflex-worker entry")
+    if not any(p.get("name") == "reflex-waiter" for p in codex_mp.get("plugins", [])):
+        errors.append("Codex marketplace.json missing reflex-waiter entry")
 
     # 2. Validate JSON files, trailing newlines, executable scripts, and zero secret leaks
     for path in sorted(ROOT.rglob("*")):

@@ -1,5 +1,5 @@
 {
-  "description": "APUS Reflex Worker V2 dual-host lifecycle hooks (fail-open local Unix-socket dispatch to reflexd)",
+  "description": "APUS Reflex Waiter dual-host lifecycle hooks (fail-open local Unix-socket dispatch to reflexd)",
   "hooks": {
     "SessionStart": [
       {

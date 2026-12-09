@@ -1,4 +1,4 @@
-# Security Policy — APUS Reflex Worker Plugin
+# Security Policy — APUS Reflex Waiter
 
 ## Security Model
 
@@ -12,4 +12,4 @@
 
 Please **do not** open a public issue with exploit details or credentials. Report security issues privately via GitHub Security Advisories at:
 
-<https://github.com/APUS-AI-Lab/apus-reflex-plugin/security/advisories/new>
+<https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter/security/advisories/new>

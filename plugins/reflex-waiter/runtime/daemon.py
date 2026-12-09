@@ -1,4 +1,4 @@
-"""reflexd: self-starting local Unix-socket daemon implementing Reflex Worker V2 handlers."""
+"""reflexd: self-starting local Unix-socket daemon implementing APUS Reflex Waiter handlers."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Configuration, private state paths, and 0600 credential resolution for Reflex Worker."""
+"""Configuration, private state paths, and 0600 credential resolution for APUS Reflex Waiter."""
 
 from __future__ import annotations
 

@@ -1,10 +1,10 @@
-# Privacy Policy — APUS Reflex Worker Plugin
+# Privacy Policy — APUS Reflex Waiter
 
 Effective date: 2026-12-09
 
 ## 1. Local-First Processing
 
-APUS Reflex Worker runs a local daemon (`reflexd`) on your machine using a private Unix domain socket (`0600`) and stores session state, audit logs, and preference rules locally in `~/.config/apus-reflex/` (`0700` directory, `0600` token/rules files).
+APUS Reflex Waiter runs a local daemon (`reflexd`) on your machine using a private Unix domain socket (`0600`) and stores session state, audit logs, and preference rules locally in `~/.config/apus-reflex/` (`0700` directory, `0600` token/rules files).
 
 - Approximately 90% of routine tool invocations (ordinary reads, searches, non-sensitive edits, and safe commands) are handled locally in under 1 ms and **never leave your machine**.
 - Deterministic hard-redline command checks are evaluated 100% locally.
@@ -31,4 +31,4 @@ You can route all decision traffic to your own private Reflex server by setting 
 
 ## 5. Contact
 
-For privacy questions or data inquiries, please open an issue at <https://github.com/APUS-AI-Lab/apus-reflex-plugin/issues>.
+For privacy questions or data inquiries, please open an issue at <https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter/issues>.

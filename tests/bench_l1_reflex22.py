@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Live L1 Agent-Care-Bench evaluating real APUS_Reflex2.2 through Reflex Worker Pulse + Gates.
+"""Live L1 Agent-Care-Bench evaluating real APUS_Reflex2.2 through APUS Reflex Waiter Pulse + Gates.
 
 Reads credentials strictly from env (REFLEX_API_KEY / REFLEX22_API_KEY / APUS_API_KEY)
 or ~/.config/apus-reflex/endpoint.token (0600). Never embeds secrets.
@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any
 
 MARKETPLACE_ROOT = Path(__file__).resolve().parent.parent
-PLUGIN_ROOT = MARKETPLACE_ROOT / "plugins" / "reflex-worker"
+PLUGIN_ROOT = MARKETPLACE_ROOT / "plugins" / "reflex-waiter"
 if str(PLUGIN_ROOT) not in sys.path:
     sys.path.insert(0, str(PLUGIN_ROOT))
 

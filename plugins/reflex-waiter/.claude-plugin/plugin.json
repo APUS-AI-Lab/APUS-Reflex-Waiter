@@ -1,0 +1,28 @@
+{
+  "name": "reflex-waiter",
+  "version": "0.2.1",
+  "description": "Never babysit your coding agent again. A 600ms silent waiter powered by APUS_Reflex2.2 for Stop verification, PreToolUse anti-cheat and redline guards, PostToolUse loop breaking, permission triage, and 4-gate AskUserQuestion auto-answering.",
+  "author": {
+    "name": "APUS AI Lab",
+    "url": "https://github.com/APUS-AI-Lab"
+  },
+  "homepage": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter",
+  "repository": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter",
+  "license": "MIT",
+  "keywords": [
+    "reflex",
+    "waiter",
+    "system-one",
+    "guardrails",
+    "hooks",
+    "mcp",
+    "verification"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "mcpServers": "./.mcp.json",
+  "network": {
+    "hosts": [
+      "aihub-v2.apusapps.com"
+    ]
+  }
+}

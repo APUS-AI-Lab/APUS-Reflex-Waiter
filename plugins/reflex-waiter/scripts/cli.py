@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Direct operator CLI for Reflex Worker (doctor, status, watch, rules, token setup)."""
+"""Direct operator CLI for APUS Reflex Waiter (doctor, status, watch, rules, token setup)."""
 
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ def _call(req: dict[str, object]) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="APUS Reflex Worker V2 CLI")
+    parser = argparse.ArgumentParser(description="APUS Reflex Waiter CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     sub.add_parser("doctor", help="Check daemon, credential permissions, and endpoint config")

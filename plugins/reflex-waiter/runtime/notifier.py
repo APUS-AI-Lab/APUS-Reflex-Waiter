@@ -8,7 +8,7 @@ import shutil
 import subprocess
 
 
-def send_macos_notification(title: str, body: str, subtitle: str = "APUS Reflex Worker") -> bool:
+def send_macos_notification(title: str, body: str, subtitle: str = "APUS Reflex Waiter") -> bool:
     """Deliver a native desktop notification safely via argv; never raises."""
     if os.environ.get("APUS_REFLEX_DISABLE_NOTIFY") == "1":
         return False

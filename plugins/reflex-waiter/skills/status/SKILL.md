@@ -1,12 +1,12 @@
 ---
 name: status
-description: Check APUS Reflex Worker multi-session radar, daemon health, active task cards, verification receipts, rules, and open notifications.
+description: Check APUS Reflex Waiter multi-session radar, daemon health, active task cards, verification receipts, rules, and open notifications.
 disable-model-invocation: true
 ---
 
-# Reflex Worker Status Radar
+# Reflex Waiter Status Radar
 
-Use this skill when the user asks what coding sessions Reflex Worker is monitoring, which verification receipts have passed, whether any alerts are open, or whether `reflexd` and `APUS_Reflex2.2` credentials are healthy.
+Use this skill when the user asks what coding sessions Reflex Waiter is monitoring, which verification receipts have passed, whether any alerts are open, or whether `reflexd` and `APUS_Reflex2.2` credentials are healthy.
 
 ## Procedure
 

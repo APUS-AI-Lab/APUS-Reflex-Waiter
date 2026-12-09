@@ -5,19 +5,20 @@
     "url": "https://github.com/APUS-AI-Lab"
   },
   "metadata": {
-    "description": "APUS Reflex Worker V2 dual-host System 1 attention proxy marketplace for Claude Code and Codex CLI."
+    "description": "APUS Reflex Waiter — 600ms silent System-1 waiter plugin marketplace for Claude Code and Codex CLI."
   },
   "plugins": [
     {
-      "name": "reflex-worker",
-      "source": "./plugins/reflex-worker",
-      "description": "600ms System-1 copilot powered by APUS_Reflex2.2: blocks premature stops, test-assertion cheating, destructive redlines, and debugging loops across Claude Code and Codex CLI.",
-      "version": "0.2.0",
-      "homepage": "https://github.com/APUS-AI-Lab/apus-reflex-plugin",
-      "repository": "https://github.com/APUS-AI-Lab/apus-reflex-plugin",
+      "name": "reflex-waiter",
+      "source": "./plugins/reflex-waiter",
+      "description": "Never babysit your coding agent again. A 600ms silent waiter powered by APUS_Reflex2.2 that watches unattended runs, catches fake-done & test cheating, blocks destructive redlines, and taps you only when it matters.",
+      "version": "0.2.1",
+      "homepage": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter",
+      "repository": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter",
       "license": "MIT",
       "keywords": [
         "reflex",
+        "waiter",
         "system-one",
         "guardrails",
         "hooks",

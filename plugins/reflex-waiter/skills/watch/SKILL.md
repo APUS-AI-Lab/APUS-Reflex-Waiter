@@ -1,12 +1,12 @@
 ---
 name: watch
-description: Configure APUS Reflex Worker watch mode (assist, semi, auto), task card goal, constraints, and expected verification checks for the current coding session.
+description: Configure APUS Reflex Waiter watch mode (assist, semi, auto), task card goal, constraints, and expected verification checks for the current coding session.
 disable-model-invocation: true
 ---
 
-# Configure Reflex Worker Watch Mode
+# Configure Reflex Waiter Watch Mode
 
-Use this skill when the user wants to enable, tune, or inspect Reflex Worker supervision for the current coding session.
+Use this skill when the user wants to enable, tune, or inspect Reflex Waiter supervision for the current coding session.
 
 ## Procedure
 

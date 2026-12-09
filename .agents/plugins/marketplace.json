@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "reflex-worker",
+      "name": "reflex-waiter",
       "source": {
         "source": "local",
-        "path": "./plugins/reflex-worker"
+        "path": "./plugins/reflex-waiter"
       },
       "policy": {
         "installation": "AVAILABLE",

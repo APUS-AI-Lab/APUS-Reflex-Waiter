@@ -1,6 +1,6 @@
 ---
 name: rules
-description: Inspect, approve, or disable local APUS Reflex Worker project preference rules stored in ~/.config/apus-reflex/rules.json.
+description: Inspect, approve, or disable local APUS Reflex Waiter project preference rules stored in ~/.config/apus-reflex/rules.json.
 disable-model-invocation: true
 ---
 

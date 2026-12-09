@@ -143,7 +143,7 @@ class ReflexPulseClient:
             "Authorization": f"Bearer {self.api_key}",
             "Content-Type": "application/json",
             "Accept": "application/json",
-            "User-Agent": f"APUS-ReflexWorker/{__version__}",
+            "User-Agent": f"APUS-ReflexWaiter/{__version__}",
             "Connection": "keep-alive",
         }
 

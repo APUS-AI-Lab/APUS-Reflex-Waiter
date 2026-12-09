@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stdio JSON-RPC 2.0 MCP server bundled inside the dual-host Reflex Worker plugin."""
+"""Stdio JSON-RPC 2.0 MCP server bundled inside the dual-host APUS Reflex Waiter plugin."""
 
 from __future__ import annotations
 
@@ -23,12 +23,12 @@ MAX_RPC_BYTES = 128 * 1024
 TOOLS = [
     {
         "name": "reflex_status",
-        "description": "Inspect Reflex Worker multi-session radar, active task cards, rules, and open notifications.",
+        "description": "Inspect Reflex Waiter multi-session radar, active task cards, rules, and open notifications.",
         "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
     },
     {
         "name": "reflex_watch",
-        "description": "Configure Reflex Worker watch mode (assist, semi, auto), task goal, constraints, and expected verification checks.",
+        "description": "Configure Reflex Waiter watch mode (assist, semi, auto), task goal, constraints, and expected verification checks.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -148,7 +148,7 @@ def handle_rpc_line(raw: str) -> dict[str, Any] | None:
             "result": {
                 "protocolVersion": wanted if wanted in versions else versions[0],
                 "capabilities": {"tools": {}},
-                "serverInfo": {"name": "reflex-worker", "version": __version__},
+                "serverInfo": {"name": "reflex-waiter", "version": __version__},
             },
         }
     if method == "ping":

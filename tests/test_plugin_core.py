@@ -1,4 +1,4 @@
-"""Unit, security, 4-gate, daemon IPC, fail-open, and MCP stdio tests for Reflex Worker V2."""
+"""Unit, security, 4-gate, daemon IPC, fail-open, and MCP stdio tests for APUS Reflex Waiter."""
 
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any
 
 MARKETPLACE_ROOT = Path(__file__).resolve().parent.parent
-PLUGIN_ROOT = MARKETPLACE_ROOT / "plugins" / "reflex-worker"
+PLUGIN_ROOT = MARKETPLACE_ROOT / "plugins" / "reflex-waiter"
 if str(PLUGIN_ROOT) not in sys.path:
     sys.path.insert(0, str(PLUGIN_ROOT))
 
@@ -214,7 +214,7 @@ class TestPulseClientAndGates(unittest.TestCase):
             )
             self.assertAlmostEqual(res.answers["q_ok"]["noul"], 0.95)
             self.assertEqual(captured[0]["path"], "/v1/systemone")
-            self.assertIn("APUS-ReflexWorker/", captured[0]["ua"])
+            self.assertIn("APUS-ReflexWaiter/", captured[0]["ua"])
             self.assertNotIn("super_secret_bearer_token_99999", json.dumps(captured[0]["body"]))
 
             fail_next["flag"] = True
@@ -738,7 +738,7 @@ class TestSubprocessDaemonFailOpenAndMcp(unittest.TestCase):
                 )
                 replies = [json.loads(ln) for ln in p_mcp.stdout.splitlines() if ln.strip()]
                 self.assertEqual(len(replies), 5)
-                self.assertEqual(replies[0]["result"]["serverInfo"]["name"], "reflex-worker")
+                self.assertEqual(replies[0]["result"]["serverInfo"]["name"], "reflex-waiter")
                 self.assertEqual(len(replies[1]["result"]["tools"]), 4)
                 self.assertFalse(replies[2]["result"]["isError"])
                 status_payload = json.loads(replies[3]["result"]["content"][0]["text"])

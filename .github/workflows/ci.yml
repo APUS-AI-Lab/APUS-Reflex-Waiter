@@ -3,7 +3,7 @@ name: CI
 on:
   push:
     branches: [main]
-    tags: ["v*", "reflex-worker--v*"]
+    tags: ["v*", "reflex-waiter--v*"]
   pull_request:
   workflow_dispatch:
 

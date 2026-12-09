@@ -1,0 +1,37 @@
+{
+  "name": "reflex-waiter",
+  "version": "0.2.1",
+  "description": "Never babysit your coding agent again. A 600ms silent waiter powered by APUS_Reflex2.2 for Stop verification, PreToolUse anti-cheat and redline guards, PostToolUse loop breaking, and permission triage.",
+  "author": {
+    "name": "APUS AI Lab",
+    "url": "https://github.com/APUS-AI-Lab"
+  },
+  "homepage": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter",
+  "repository": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter",
+  "license": "MIT",
+  "keywords": [
+    "reflex",
+    "waiter",
+    "system-one",
+    "guardrails",
+    "hooks",
+    "mcp",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "APUS Reflex Waiter",
+    "shortDescription": "600ms silent waiter for coding agents",
+    "longDescription": "Never babysit your coding agent again. Self-starting local reflexd daemon + APUS_Reflex2.2 Reflex Pulse guards for Claude Code and Codex CLI: watches unattended runs, catches fake-done and test cheating, blocks redlines, breaks debugging loops, and taps you only when it matters.",
+    "developerName": "APUS AI Lab",
+    "category": "Developer Tools",
+    "websiteURL": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter",
+    "privacyPolicyURL": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/APUS-AI-Lab/APUS-Reflex-Waiter/blob/main/LICENSE",
+    "brandColor": "#0EA5E9",
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png"
+  }
+}

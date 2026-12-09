@@ -1,6 +1,6 @@
-# APUS Reflex Worker V2
+# APUS Reflex Waiter
 
-APUS Reflex Worker is a 600ms dual-host System-1 copilot plugin for **Claude Code** and **Codex CLI**, powered by `APUS_Reflex2.2` (`/v1/systemone`) and backed by a zero-dependency Python 3.10+ local daemon (`reflexd`).
+APUS Reflex Waiter is a 600ms silent dual-host System-1 waiter plugin for **Claude Code** and **Codex CLI**, powered by `APUS_Reflex2.2` (`/v1/systemone`) and backed by a zero-dependency Python 3.10+ local daemon (`reflexd`).
 
 ## Capabilities
 
@@ -16,18 +16,18 @@ APUS Reflex Worker is a 600ms dual-host System-1 copilot plugin for **Claude Cod
 ### Claude Code
 
 ```sh
-claude plugin marketplace add APUS-AI-Lab/apus-reflex-plugin
-claude plugin install reflex-worker@apus-reflex
+claude plugin marketplace add APUS-AI-Lab/APUS-Reflex-Waiter
+claude plugin install reflex-waiter@apus-reflex
 ```
 
 ### Codex CLI
 
 ```sh
-codex plugin marketplace add APUS-AI-Lab/apus-reflex-plugin
-codex plugin add reflex-worker@apus-reflex
+codex plugin marketplace add APUS-AI-Lab/APUS-Reflex-Waiter
+codex plugin add reflex-waiter@apus-reflex
 ```
 
-In Codex CLI, newly installed plugin hooks start in `untrusted` state. Open `/hooks` inside Codex and approve the `reflex-worker` hooks once so lifecycle interception activates.
+In Codex CLI, newly installed plugin hooks start in `untrusted` state. Open `/hooks` inside Codex and approve the `reflex-waiter` hooks once so lifecycle interception activates.
 
 ## Credentials
 
